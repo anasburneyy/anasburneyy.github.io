@@ -1,0 +1,1 @@
+import{BR as e}from"./index-DqmheC9I.js";var t=`Among the ${e.lower.replace(/^the /,``).replace(/^\w/,e=>e.toUpperCase())}`;export{t};
