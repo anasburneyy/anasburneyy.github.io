@@ -1,0 +1,1 @@
+import"./index-CFfaChFe.js";import{t as e}from"./TableScores-Dbb2jM-r.js";function t(t){e(t,{game:`hippo`})}export{t as default};
