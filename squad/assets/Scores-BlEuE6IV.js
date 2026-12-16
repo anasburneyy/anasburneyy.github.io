@@ -1,0 +1,1 @@
+import"./index-B8CMcm_L.js";import{t as e}from"./TableScores-ape9BsKT.js";function t(t){e(t,{game:`paint`})}export{t as default};

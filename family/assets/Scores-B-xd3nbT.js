@@ -1,0 +1,1 @@
+import"./index-CSdNu3S5.js";import{t as e}from"./TableScores-CotPjeEn.js";function t(t){e(t,{game:`stick`})}export{t as default};

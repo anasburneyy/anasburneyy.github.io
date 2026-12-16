@@ -1,1 +1,0 @@
-import"./index-hD3XT322.js";import{t as e}from"./TableScores-D4-Xdiki.js";function t(t){e(t,{game:`sumo`})}export{t as default};
