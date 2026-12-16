@@ -1,1 +1,0 @@
-import"./index-CSdNu3S5.js";import{t as e}from"./TableScores-CotPjeEn.js";function t(t){e(t,{game:`paint`})}export{t as default};

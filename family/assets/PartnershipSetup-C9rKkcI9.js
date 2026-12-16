@@ -1,1 +1,0 @@
-import{HR as e,KA as t,VR as n}from"./index-CSdNu3S5.js";import r from"./Setup-BTafRJ2r.js";function i(i,a){e(a,!0),t.partnership=!0,r(i,{get here(){return a.here},partner:!0}),n()}export{i as default};

@@ -1,1 +1,0 @@
-import{DL as e,EL as t,Vh as n}from"./index-B8CMcm_L.js";var r=new Set([`$$slots`,`$$events`,`$$legacy`]);function i(i,a){let o=t(a,r),s={name:`minus`,size:24,node:[[`path`,{d:`M5 12h14`}]]};n(i,e(()=>o,{get icon(){return s}}))}export{i as t};

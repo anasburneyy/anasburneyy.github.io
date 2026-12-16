@@ -1,1 +1,0 @@
-import{HR as e,KA as t,VR as n}from"./index-B8CMcm_L.js";import r from"./Setup-CTD2BGVX.js";function i(i,a){e(a,!0),t.partnership=!0,r(i,{get here(){return a.here},partner:!0}),n()}export{i as default};

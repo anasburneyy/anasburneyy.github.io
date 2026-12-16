@@ -1,0 +1,1 @@
+import"./index-CtamBTra.js";import{t as e}from"./TableScores-_t3Fz31u.js";function t(t){e(t,{game:`paint`})}export{t as default};
