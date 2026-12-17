@@ -1,1 +1,0 @@
-import{JA as e,UR as t,WR as n}from"./index-C0GytEhq.js";import r from"./Setup-D9eGNAO9.js";function i(i,a){n(a,!0),e.partnership=!0,r(i,{get here(){return a.here},partner:!0}),t()}export{i as default};

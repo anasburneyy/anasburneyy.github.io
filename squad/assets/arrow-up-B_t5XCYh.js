@@ -1,1 +1,0 @@
-import{OL as e,Uh as t,kL as n}from"./index-C0GytEhq.js";var r=new Set([`$$slots`,`$$events`,`$$legacy`]);function i(i,a){let o=e(a,r),s={name:`arrow-up`,size:24,node:[[`path`,{d:`m5 12 7-7 7 7`}],[`path`,{d:`M12 19V5`}]]};t(i,n(()=>o,{get icon(){return s}}))}export{i as t};

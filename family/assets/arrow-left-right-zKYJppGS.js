@@ -1,1 +1,0 @@
-import{OL as e,Uh as t,kL as n}from"./index-CtamBTra.js";var r=new Set([`$$slots`,`$$events`,`$$legacy`]);function i(i,a){let o=e(a,r),s={name:`arrow-left-right`,size:24,node:[[`path`,{d:`M8 3 4 7l4 4`}],[`path`,{d:`M4 7h16`}],[`path`,{d:`m16 21 4-4-4-4`}],[`path`,{d:`M20 17H4`}]]};t(i,n(()=>o,{get icon(){return s}}))}export{i as t};

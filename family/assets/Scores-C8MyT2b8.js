@@ -1,0 +1,1 @@
+import"./index-D5jfS3jh.js";import{t as e}from"./TableScores-D04xm2KV.js";function t(t){e(t,{game:`hippo`})}export{t as default};

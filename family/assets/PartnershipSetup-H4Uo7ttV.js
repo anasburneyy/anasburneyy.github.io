@@ -1,0 +1,1 @@
+import{JA as e,UR as t,WR as n}from"./index-D5jfS3jh.js";import r from"./Setup-CCN9-TuZ.js";function i(i,a){n(a,!0),e.partnership=!0,r(i,{get here(){return a.here},partner:!0}),t()}export{i as default};
