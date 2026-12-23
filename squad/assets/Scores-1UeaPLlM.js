@@ -1,0 +1,1 @@
+import"./index-DizSPa-L.js";import{t as e}from"./TableScores-BQRXt4BF.js";function t(t){e(t,{game:`sumo`})}export{t as default};

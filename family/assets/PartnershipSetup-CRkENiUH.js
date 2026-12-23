@@ -1,1 +1,0 @@
-import{GR as e,WR as t,YA as n}from"./index-DY_JtAe1.js";import r from"./Setup-DtlrKcSL.js";function i(i,a){e(a,!0),n.partnership=!0,r(i,{get here(){return a.here},partner:!0}),t()}export{i as default};

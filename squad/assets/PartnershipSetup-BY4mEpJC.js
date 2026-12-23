@@ -1,1 +1,0 @@
-import{GR as e,WR as t,YA as n}from"./index-CVw4uTMZ.js";import r from"./Setup-RSlWYPr0.js";function i(i,a){e(a,!0),n.partnership=!0,r(i,{get here(){return a.here},partner:!0}),t()}export{i as default};

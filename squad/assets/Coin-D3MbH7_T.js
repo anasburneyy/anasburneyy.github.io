@@ -1,0 +1,1 @@
+import{DR as e,JL as t,NL as n,YL as r,gR as i,mR as a}from"./index-DizSPa-L.js";var o=i(`<span aria-hidden="true"><i class="svelte-91l5o4"></i></span>`);function s(i,s){let c=n(s,`size`,3,16),l=n(s,`ghost`,3,!1);var u=o();let d;e(()=>{d=r(u,1,`coin k-${s.kind??``}`,`svelte-91l5o4`,d,{ghost:l()}),t(u,`--s:${c()??``}px`)}),a(i,u)}export{s as t};
