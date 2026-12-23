@@ -1,1 +1,0 @@
-import{OL as e,Uh as t,kL as n}from"./index-BuuNCj9L.js";var r=new Set([`$$slots`,`$$events`,`$$legacy`]);function i(i,a){let o=e(a,r),s={name:`minus`,size:24,node:[[`path`,{d:`M5 12h14`}]]};t(i,n(()=>o,{get icon(){return s}}))}export{i as t};

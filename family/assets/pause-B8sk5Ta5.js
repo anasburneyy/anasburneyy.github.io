@@ -1,0 +1,1 @@
+import{AL as e,Uh as t,kL as n}from"./index-DY_JtAe1.js";var r=new Set([`$$slots`,`$$events`,`$$legacy`]);function i(i,a){let o=n(a,r),s={name:`pause`,size:24,node:[[`rect`,{x:`14`,y:`3`,width:`5`,height:`18`,rx:`1`}],[`rect`,{x:`5`,y:`3`,width:`5`,height:`18`,rx:`1`}]]};t(i,e(()=>o,{get icon(){return s}}))}export{i as t};
