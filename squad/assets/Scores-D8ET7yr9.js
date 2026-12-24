@@ -1,0 +1,1 @@
+import"./index-Bet8ukSp.js";import{t as e}from"./TableScores-Cf6JBLrn.js";function t(t){e(t,{game:`stick`})}export{t as default};

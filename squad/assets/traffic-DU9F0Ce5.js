@@ -1,0 +1,1 @@
+import"./index-Bet8ukSp.js";import{t as e}from"./HostSetup-3PAOXHQZ.js";function t(t,n){e(t,{id:`traffic`,get here(){return n.here}})}export{t as default};

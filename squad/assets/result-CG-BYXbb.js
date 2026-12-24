@@ -1,0 +1,1 @@
+function e(e,t){return t.map(t=>({id:t.id,name:t.name,place:t.place,score:t.score,...t.bot?{bot:!0}:{marks:{[`${e}.best`]:t.score}}}))}export{e as t};

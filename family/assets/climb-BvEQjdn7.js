@@ -1,0 +1,1 @@
+import"./index-De3gQrDi.js";import{t as e}from"./HostSetup-BWF1QuOo.js";function t(t,n){e(t,{id:`climb`,get here(){return n.here}})}export{t as default};
