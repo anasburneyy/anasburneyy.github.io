@@ -1,0 +1,1 @@
+import{Ag as e,_R as t,gR as n}from"./index-B0Zx9uxf.js";var r=new Set([`$$slots`,`$$events`,`$$legacy`]);function i(i,a){let o=n(a,r),s={name:`minus`,size:24,node:[[`path`,{d:`M5 12h14`}]]};e(i,t(()=>o,{get icon(){return s}}))}export{i as t};

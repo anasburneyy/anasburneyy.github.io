@@ -1,0 +1,1 @@
+import"./index-D3gGoF9C.js";import{t as e}from"./TableScores-Dx3YN5UF.js";function t(t){e(t,{game:`paint`})}export{t as default};

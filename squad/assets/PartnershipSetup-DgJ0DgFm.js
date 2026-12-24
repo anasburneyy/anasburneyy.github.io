@@ -1,0 +1,1 @@
+import{Ij as e,Mz as t,jz as n}from"./index-D3gGoF9C.js";import r from"./Setup-Cw1hb7cC.js";function i(i,a){t(a,!0),e.partnership=!0,r(i,{get here(){return a.here},partner:!0}),n()}export{i as default};

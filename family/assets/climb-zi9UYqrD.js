@@ -1,1 +1,0 @@
-import"./index-BmoBJc4A.js";import{t as e}from"./HostSetup-m9cyjijV.js";function t(t,n){e(t,{id:`climb`,get here(){return n.here}})}export{t as default};
