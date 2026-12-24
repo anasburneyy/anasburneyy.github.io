@@ -1,1 +1,0 @@
-import"./index-Bet8ukSp.js";import{t as e}from"./TableScores-Cf6JBLrn.js";function t(t){e(t,{game:`hippo`})}export{t as default};

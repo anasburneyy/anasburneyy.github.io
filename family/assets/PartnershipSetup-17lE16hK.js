@@ -1,1 +1,0 @@
-import{Ij as e,Mz as t,jz as n}from"./index-De3gQrDi.js";import r from"./Setup-DpDMJnSt.js";function i(i,a){t(a,!0),e.partnership=!0,r(i,{get here(){return a.here},partner:!0}),n()}export{i as default};

@@ -1,1 +1,0 @@
-import{Ij as e,vL as t,yM as n,zj as r}from"./index-De3gQrDi.js";var i=e=>[...e].reduce((e,t)=>e*31+t.charCodeAt(0)>>>0,7);function a(a,o,s=!1){return{id:a,name:o,squad:(s?void 0:n(a)?.squad??(e.code?r(a).squad:void 0))??`c-${t[i(a+o)%t.length].id.replace(/^c-/,``)}`}}export{a as t};
