@@ -1,1 +1,0 @@
-import{$j as e,Jz as t,Yz as n}from"./index-b6uL6JW1.js";import r from"./Setup-nxatIE4X.js";function i(i,a){n(a,!0),e.partnership=!0,r(i,{get here(){return a.here},partner:!0}),t()}export{i as default};

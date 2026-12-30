@@ -1,1 +1,0 @@
-import"./index-1cEq8S5i.js";import{t as e}from"./HostSetup-B5XES4Yi.js";function t(t,n){e(t,{id:`kites`,get here(){return n.here}})}export{t as default};

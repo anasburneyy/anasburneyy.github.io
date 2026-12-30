@@ -1,0 +1,1 @@
+import{Kg as e,MR as t,NR as n}from"./index-CI2FI6tn.js";var r=new Set([`$$slots`,`$$events`,`$$legacy`]);function i(i,a){let o=t(a,r),s={name:`check`,size:24,node:[[`path`,{d:`M20 6 9 17l-5-5`}]]};e(i,n(()=>o,{get icon(){return s}}))}export{i as t};

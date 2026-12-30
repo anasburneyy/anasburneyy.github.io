@@ -1,0 +1,1 @@
+import{AR as e,zt as t}from"./index-CI2FI6tn.js";var n=()=>t(e.stack[e.stack.length-1].split(`-`)[0]);export{n as t};
