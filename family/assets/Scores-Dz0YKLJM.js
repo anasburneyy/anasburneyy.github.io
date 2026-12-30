@@ -1,1 +1,0 @@
-import"./index-B0Zx9uxf.js";import{t as e}from"./TableScores-CsNx6Tds.js";function t(t){e(t,{game:`sumo`})}export{t as default};

@@ -1,0 +1,1 @@
+import"./index-b6uL6JW1.js";import{t as e}from"./TableScores-CS-g6yo2.js";function t(t){e(t,{game:`stick`})}export{t as default};

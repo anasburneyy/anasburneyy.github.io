@@ -1,0 +1,1 @@
+import{jR as e,zt as t}from"./index-1cEq8S5i.js";var n=()=>t(e.stack[e.stack.length-1].split(`-`)[0]);export{n as t};
