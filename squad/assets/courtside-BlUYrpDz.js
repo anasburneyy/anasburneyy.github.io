@@ -1,0 +1,1 @@
+import{aM as e,qM as t,rM as n}from"./index-DAaxI-sA.js";import{t as r}from"./who-Dcd-IgKY.js";function i(){let i=n.code?e().map(({id:e,m:t})=>r(e,t.name)):t.players.map(e=>r(e.id,e.name));for(let e=0;i.length<6;e++)i.push(r(`fan${e*5}`,``,!0));return i}export{i as courtside};

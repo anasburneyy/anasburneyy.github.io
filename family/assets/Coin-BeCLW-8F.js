@@ -1,0 +1,1 @@
+import{Az as e,Oz as t,Vz as n,cz as r,lz as i,qR as a}from"./index-TDL5F69k.js";var o=e(`<span aria-hidden="true"><i class="svelte-91l5o4"></i></span>`);function s(e,s){let c=a(s,`size`,3,16),l=a(s,`ghost`,3,!1);var u=o();let d;n(()=>{d=i(u,1,`coin k-${s.kind??``}`,`svelte-91l5o4`,d,{ghost:l()}),r(u,`--s:${c()??``}px`)}),t(e,u)}export{s as t};

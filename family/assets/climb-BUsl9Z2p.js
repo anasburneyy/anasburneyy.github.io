@@ -1,1 +1,0 @@
-import"./index-DY3Mx6Lw.js";import{t as e}from"./HostSetup-CUjraURm.js";function t(t,n){e(t,{id:`climb`,get here(){return n.here}})}export{t as default};

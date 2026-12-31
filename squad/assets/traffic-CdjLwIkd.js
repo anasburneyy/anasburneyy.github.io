@@ -1,0 +1,1 @@
+import"./index-DAaxI-sA.js";import{t as e}from"./HostSetup-CBlHkKjP.js";function t(t,n){e(t,{id:`traffic`,get here(){return n.here}})}export{t as default};

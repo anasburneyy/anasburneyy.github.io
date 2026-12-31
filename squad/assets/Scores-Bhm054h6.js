@@ -1,0 +1,1 @@
+import"./index-DAaxI-sA.js";import{t as e}from"./TableScores-Bm7gpegd.js";function t(t){e(t,{game:`paint`})}export{t as default};

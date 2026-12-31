@@ -1,0 +1,1 @@
+import{lB as e,rM as t,uB as n}from"./index-TDL5F69k.js";import r from"./Setup-pCzwhwgT.js";function i(i,a){n(a,!0),t.partnership=!0,r(i,{get here(){return a.here},partner:!0}),e()}export{i as default};

@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-DK3Fl9T5.js";import{XL as t,XM as n,oM as r,rM as i}from"./index-TDL5F69k.js";var a=e({whoIs:()=>s}),o=e=>[...e].reduce((e,t)=>e*31+t.charCodeAt(0)>>>0,7);function s(e,a,s=!1){return{id:e,name:a,squad:(s?void 0:n(e)?.squad??(i.code?r(e).squad:void 0))??`c-${t[o(e+a)%t.length].id.replace(/^c-/,``)}`}}export{a as n,s as t};

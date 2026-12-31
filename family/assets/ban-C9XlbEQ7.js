@@ -1,0 +1,1 @@
+import{JR as e,YR as t,Zg as n}from"./index-TDL5F69k.js";var r=new Set([`$$slots`,`$$events`,`$$legacy`]);function i(i,a){let o=e(a,r),s={name:`ban`,size:24,node:[[`circle`,{cx:`12`,cy:`12`,r:`10`}],[`path`,{d:`M4.929 4.929 19.07 19.071`}]]};n(i,t(()=>o,{get icon(){return s}}))}export{i as t};

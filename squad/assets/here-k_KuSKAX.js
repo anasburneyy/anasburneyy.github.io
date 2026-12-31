@@ -1,1 +1,0 @@
-import{UR as e,zt as t}from"./index-CcO9HuON.js";var n=()=>t(e.stack[e.stack.length-1].split(`-`)[0]);export{n as t};

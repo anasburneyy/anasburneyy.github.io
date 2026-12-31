@@ -1,0 +1,1 @@
+import{JR as e,YR as t,Zg as n}from"./index-DAaxI-sA.js";var r=new Set([`$$slots`,`$$events`,`$$legacy`]);function i(i,a){let o=e(a,r),s={name:`pause`,size:24,node:[[`rect`,{x:`14`,y:`3`,width:`5`,height:`18`,rx:`1`}],[`rect`,{x:`5`,y:`3`,width:`5`,height:`18`,rx:`1`}]]};n(i,t(()=>o,{get icon(){return s}}))}export{i as t};
