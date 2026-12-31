@@ -1,12 +1,14 @@
-const CACHE = 'huddle-ecb8213d2e';
-const FILES = ["./","./assets/index-C4j-mPYn.js","./assets/esm-D5cgywDN.js","./assets/esm-DvK317bV.js","./assets/web-Cw9GEJnG.js","./assets/web-cK98EEqV.js","./assets/alara-BNLUq9jU.webp","./assets/alara-B_3_Fe64.webp","./assets/ayra-6ghVmuLd.webp","./assets/ayra-C-_MJ3iW.webp","./assets/fredoka-latin-wght-normal-DM6njrJ3.woff2","./assets/head-alara-DCXvngFJ.webp","./assets/head-ayra-D-pn19Pv.webp","./assets/head-izel-ELnWDWsR.webp","./assets/index-CYInWW-l.css","./assets/izel-C0DQNYE8.webp","./assets/izel-D3NtSZ7Z.webp","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./manifest.webmanifest"];
+const CACHE = 'huddle-kids-4e206eea0f';
+const FILES = ["./","./assets/index-8_klTCwO.js","./assets/esm-4ZKGj4AK.js","./assets/esm-DgJ-pcxj.js","./assets/web-BELCVVRu.js","./assets/web-BwElsfi9.js","./assets/alara-BNLUq9jU.webp","./assets/alara-B_3_Fe64.webp","./assets/ayra-6ghVmuLd.webp","./assets/ayra-C-_MJ3iW.webp","./assets/fredoka-latin-wght-normal-DM6njrJ3.woff2","./assets/head-alara-DCXvngFJ.webp","./assets/head-ayra-D-pn19Pv.webp","./assets/head-izel-ELnWDWsR.webp","./assets/index-CYInWW-l.css","./assets/izel-C0DQNYE8.webp","./assets/izel-D3NtSZ7Z.webp","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./manifest.webmanifest"];
+// Only this app's old copies are cleared: the other apps at the same address keep theirs for when there's no signal.
+const MINE = /^(huddle-kids-|huddle-[0-9a-f]{10}$)/;
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && MINE.test(k)).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });

@@ -1,1 +1,0 @@
-import"./index-Dl8oEsXj.js";import{t as e}from"./HostSetup-Qnqsw3Lp.js";function t(t,n){e(t,{id:`traffic`,get here(){return n.here}})}export{t as default};

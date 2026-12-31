@@ -1,0 +1,1 @@
+import"./index-CxCV8EYG.js";import{t as e}from"./HostSetup-bCkqgKhb.js";function t(t,n){e(t,{id:`sawari`,get here(){return n.here}})}export{t as default};

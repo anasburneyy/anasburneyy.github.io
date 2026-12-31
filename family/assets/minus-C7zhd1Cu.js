@@ -1,1 +1,0 @@
-import{Kg as e,MR as t,NR as n}from"./index-Dl8oEsXj.js";var r=new Set([`$$slots`,`$$events`,`$$legacy`]);function i(i,a){let o=t(a,r),s={name:`minus`,size:24,node:[[`path`,{d:`M5 12h14`}]]};e(i,n(()=>o,{get icon(){return s}}))}export{i as t};
