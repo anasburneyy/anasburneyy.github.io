@@ -1,0 +1,1 @@
+import"./index-CIWqsX5e.js";import{t as e}from"./HostSetup-D_NFPUQ7.js";function t(t,n){e(t,{id:`hockey`,get here(){return n.here}})}export{t as default};

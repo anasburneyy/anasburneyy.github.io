@@ -1,0 +1,1 @@
+import"./index-CKsW-Evv.js";import{t as e}from"./HostSetup-l58kExb-.js";function t(t,n){e(t,{id:`volley`,get here(){return n.here}})}export{t as default};
