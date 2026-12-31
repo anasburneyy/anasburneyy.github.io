@@ -1,1 +1,0 @@
-import"./index-CKsW-Evv.js";import{t as e}from"./TableScores-BK9q6CWs.js";function t(t){e(t,{game:`stick`})}export{t as default};

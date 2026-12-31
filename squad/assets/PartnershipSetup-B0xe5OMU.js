@@ -1,0 +1,1 @@
+import{eM as e,oB as t,sB as n}from"./index-CcO9HuON.js";import r from"./Setup-C6Qb1Sp8.js";function i(i,a){n(a,!0),e.partnership=!0,r(i,{get here(){return a.here},partner:!0}),t()}export{i as default};

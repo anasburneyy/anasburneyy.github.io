@@ -1,1 +1,0 @@
-import{Cz as e,HR as t,Iz as n,Tz as r,iz as i,rz as a}from"./index-CIWqsX5e.js";var o=r(`<span aria-hidden="true"><i class="svelte-91l5o4"></i></span>`);function s(r,s){let c=t(s,`size`,3,16),l=t(s,`ghost`,3,!1);var u=o();let d;n(()=>{d=i(u,1,`coin k-${s.kind??``}`,`svelte-91l5o4`,d,{ghost:l()}),a(u,`--s:${c()??``}px`)}),e(r,u)}export{s as t};

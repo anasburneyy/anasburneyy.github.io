@@ -1,0 +1,1 @@
+import"./index-CcO9HuON.js";import{t as e}from"./HostSetup-BsiRTXbJ.js";function t(t,n){e(t,{id:`gallery`,get here(){return n.here}})}export{t as default};
